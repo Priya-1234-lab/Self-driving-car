@@ -23,8 +23,8 @@ A simple Python simulation using Pygame where a car follows a predefined path us
 
 1. Clone the repository:
 
-   git clone https://github.com//self-driving-car-simulation.git
-   cd self-driving-car-simulation
+   git clone https://github.com/Priya-1234-lab/Self-driving-car.git
+   cd Self-driving-car
 2.##Install dependencies:
 
 pip install pygame
